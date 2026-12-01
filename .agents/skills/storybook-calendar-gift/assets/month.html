@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$year 年 $month 月 · $title · $book</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#fcf6e9;--ink:#243e3b;--rule:#b8b5a0;--red:#9f3c2b}
+body{margin:0;padding:clamp(12px,4vw,60px);background:#deded1;color:var(--ink);font-family:"Songti SC","SimSun",serif}
+main{max-width:1120px;margin:auto;background:var(--paper);padding:clamp(18px,3.1vw,44px);box-shadow:0 10px 36px #263b3521}
+header,footer{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;font-family:"Microsoft YaHei",sans-serif}
+header{border-bottom:2px solid var(--ink);padding-bottom:12px;font-size:.84rem;letter-spacing:.12em}
+header strong{font-size:1.05rem;letter-spacing:.16em}
+.spread{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(22px,3.3vw,44px);margin:26px 0}
+figure{margin:0}
+.art,.placeholder{width:100%;display:block}
+.placeholder{aspect-ratio:3/2;border:1px dashed #9b9e8b;background:repeating-linear-gradient(135deg,#e6e6d8 0 1px,#eeeee2 1px 14px);display:grid;place-content:center;text-align:center;gap:9px}
+.placeholder span,.placeholder small{background:#eeeee2;padding:.15em .7em}
+h1{font-size:clamp(1.4rem,2.6vw,2.05rem);margin:16px 0 8px;letter-spacing:.045em}
+p{margin:0;line-height:1.85;font-size:1.03rem}
+.cal{align-self:start}
+.monthhead{display:flex;align-items:baseline;gap:10px;padding:0 0 10px;border-bottom:1px solid var(--ink)}
+.monthnum{font:normal clamp(58px,6.8vw,90px)/1 Georgia,serif;letter-spacing:-.07em}
+.monthhead em{font-family:Georgia,serif;font-size:1rem;letter-spacing:.08em;margin-left:auto}
+table{border-collapse:collapse;width:100%;table-layout:fixed;text-align:center}
+th{font:normal .86rem "Microsoft YaHei",sans-serif;padding:12px 0;border-bottom:1px solid var(--rule)}
+td{position:relative;height:clamp(38px,4.7vw,60px);font:normal 1.32rem Georgia,serif;border-bottom:1px solid #d5d0bb}
+th:last-child,td:last-child{color:var(--red)}
+time{position:relative;font-variant-numeric:tabular-nums}
+.seal{width:min(88%,48px);height:86%;object-fit:contain;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+footer{border-top:1px solid var(--ink);padding-top:11px;font-size:.74rem;color:#565e52;line-height:1.6}
+@media(max-width:680px){.spread{grid-template-columns:1fr}.monthnum{font-size:58px}td{height:44px}header{letter-spacing:0}}
+@media print{body{padding:0;background:white}main{box-shadow:none}.spread{grid-template-columns:1.35fr 1fr}main{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>$book</strong><span>$year 童话台历</span></header>
+<div class="spread">
+<figure>$art<figcaption><h1>$title</h1><p>$story</p></figcaption></figure>
+<section class="cal" aria-label="$year 年 $month 月日期">
+<div class="monthhead"><span class="monthnum">$month_num</span><span>月</span><em lang="en">$en_month</em></div>
+<table aria-label="$year 年 $month 月，周一至周日"><thead><tr>$weekdays</tr></thead><tbody>$rows</tbody></table>
+</section>
+</div>
+<footer><span>${edition}电子预览$notice</span><span>印厂规格待核</span></footer>
+</main>
+</body>
+</html>

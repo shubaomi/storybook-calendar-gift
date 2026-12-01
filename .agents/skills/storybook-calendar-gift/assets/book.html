@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$book · $year 童话台历</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#fbf6e9;--ink:#263c38;--mute:#5e6357;--line:#bbb6a2;--red:#99392c;--serif:"Songti SC","Noto Serif CJK SC","SimSun",serif;--sans:"Microsoft YaHei","PingFang SC",sans-serif}
+body{margin:0;background:#e2e1d6;color:var(--ink);font-family:var(--serif)}
+nav{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line)}
+nav .links{max-width:1120px;margin:auto;display:flex;gap:3px;align-items:center;overflow-x:auto;padding:5px 12px}
+nav a{flex:1 0 auto;text-align:center;text-decoration:none;color:var(--ink);font:14px var(--sans);padding:9px 10px}
+nav a:hover,nav a:focus-visible{background:#e8e9da;text-decoration:underline}
+main{width:min(100% - 32px,1120px);margin:24px auto}
+.sheet{background:var(--paper);margin:0 auto 24px;box-shadow:0 5px 20px #283a3620;scroll-margin-top:58px}
+.cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.78fr);padding:34px 38px;column-gap:40px;min-height:670px}
+.cover-copy{display:flex;flex-direction:column;min-width:0;border-block:2px solid var(--ink);padding:23px 0 15px}
+.cover-top,.running,footer{display:flex;align-items:baseline;justify-content:space-between;font-family:var(--sans);gap:10px}
+.cover-top{letter-spacing:.12em;font-size:15px}
+.cover-top span:first-child{font:italic 27px Georgia,serif;letter-spacing:.07em}
+.cover-title{margin:auto 0}
+h1{font-family:"Kaiti SC","KaiTi",var(--serif);font-weight:400;font-size:clamp(50px,6.6vw,83px);letter-spacing:.03em;line-height:1.22;margin:0 0 30px}
+.dedication p{font-size:19px;line-height:1.75;margin:0}
+.dedication p:first-child{font-family:"Kaiti SC","KaiTi",var(--serif);color:var(--red);font-size:24px;margin-bottom:8px}
+.cover figure{margin:0;min-width:0;display:grid;place-items:center}
+.cover img{display:block;max-width:100%;max-height:636px;width:auto;height:auto}
+.cover-status{font:13px var(--sans);color:var(--mute)}
+.month{min-height:665px;display:flex;flex-direction:column;padding:28px 36px 18px}
+.running{border-bottom:2px solid var(--ink);padding-bottom:10px;letter-spacing:.09em;font-size:14px}
+.running span:first-child{font-weight:600;font-size:17px}
+.spread{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);gap:38px;margin:22px 0 18px}
+.art,.placeholder{display:block;width:100%;aspect-ratio:3 / 2;object-fit:contain}
+.placeholder{display:grid;align-content:center;justify-items:center;background:#eeeada;gap:8px}
+h2{margin:15px 0 7px;font-weight:500;font-size:32px;letter-spacing:.055em;line-height:1.35}
+.story{margin:0;font-size:18px;line-height:1.8}
+.monthhead{display:flex;align-items:baseline;gap:11px;padding:0 0 10px;border-bottom:1px solid var(--ink)}
+.monthhead strong{font:normal 80px/1 Georgia,serif;letter-spacing:-.065em}
+.monthhead i{margin-left:auto;font:italic 17px Georgia,serif;letter-spacing:.07em}
+table{border-collapse:collapse;table-layout:fixed;width:100%;text-align:center}
+th{font:normal 14px var(--sans);padding:11px 0 10px;border-bottom:1px solid var(--line)}
+td{height:53px;font:normal 22px Georgia,serif;position:relative;border-bottom:1px solid #d2cebc}
+td:last-child,th:last-child{color:var(--red)}
+time{position:relative;font-variant-numeric:tabular-nums}
+.seal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(86%,43px);height:86%;object-fit:contain}
+footer{margin-top:auto;border-top:1px solid var(--ink);padding-top:10px;color:var(--mute);font-size:12px}
+@media screen and (max-width:780px){
+  main{width:min(100% - 18px,660px);margin-top:10px}
+  .sheet{margin-bottom:15px}
+  .cover{grid-template-columns:1fr 1fr;min-height:0;padding:18px;column-gap:12px}
+  .cover-copy{padding:10px 0}
+  h1{font-size:clamp(30px,6vw,48px);margin:14px 0}
+  .cover-top{font-size:11px;letter-spacing:0;flex-wrap:wrap}.cover-top span:first-child{font-size:19px}
+  .dedication p{font-size:13px;line-height:1.65}.dedication p:first-child{font-size:17px}
+  .cover-status{font-size:10px;margin:10px 0 0}
+  .month{min-height:0;padding:18px}
+  .spread{grid-template-columns:1fr;gap:18px;margin:15px 0}
+  h2{font-size:26px}.story{font-size:16px;line-height:1.75}
+  .monthhead strong{font-size:52px}td{height:42px;font-size:20px}
+}
+@page{size:1120px 744px;margin:0}
+@media print{
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  body{background:var(--paper)}nav{display:none}main{width:1120px;margin:0}
+  .sheet{box-shadow:none;margin:0;min-height:704px;break-inside:avoid;break-after:page}
+  .sheet:last-child{break-after:auto}.cover{height:704px}
+}
+</style></head>
+<body>
+<nav aria-label="跳到月份"><div class="links"><a href="#cover">封面</a>$jumps</div></nav>
+<main>
+<section class="sheet cover" id="cover" aria-labelledby="book-title">
+ <div class="cover-copy"><header class="cover-top"><span>$year</span><span>童话礼物台历</span></header>
+ <div class="cover-title"><h1 id="book-title">$book</h1><div class="dedication">$dedication</div></div>
+ <p class="cover-status">$status</p></div>
+ <figure>$cover_art</figure>
+</section>
+$pages
+</main></body></html>
