@@ -16,7 +16,7 @@ calendar. The protagonist collects fallen leaves and draws maps for them.
 There are no photos and the birthday is unconfirmed.
 ```
 
-For a real gift, keep approved photos, the completed questionnaire, and finished artwork in a separate local folder outside the project and all Git worktrees. Start with an object illustration or a placeholder when photos are unavailable. Leave an unconfirmed birthday blank. Review one character study and one month page before illustrating the full year.
+For a real gift, start by telling Codex who it is for. It will ask about a moment that reminds you of them, follow up on your answers a few questions at a time, and check its understanding with you before proposing a sample page. Keep approved photos, the completed questionnaire, and finished artwork in a separate local folder outside the project and all Git worktrees. Start with an object illustration or a placeholder when photos are unavailable. Leave an unconfirmed birthday blank. Review one character study and one month page before illustrating the full year.
 
 ## Run the fictional examples
 
