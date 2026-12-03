@@ -16,7 +16,9 @@ calendar. The protagonist collects fallen leaves and draws maps for them.
 There are no photos and the birthday is unconfirmed.
 ```
 
-For a real gift, start by telling Codex who it is for. It will ask about a moment that reminds you of them, follow up on your answers a few questions at a time, and check its understanding with you before proposing a sample page. Keep approved photos, the completed questionnaire, and finished artwork in a separate local folder outside the project and all Git worktrees. Start with an object illustration or a placeholder when photos are unavailable. Leave an unconfirmed birthday blank. Review one character study and one month page before illustrating the full year.
+For a real gift, start by telling Codex who it is for. It will ask about a moment that reminds you of them, follow up on your answers a few questions at a time, and check its understanding with you before proposing a sample page. Keep approved photos, the completed questionnaire, and finished artwork in a separate local folder outside the project and all Git worktrees. Start with an object illustration or a placeholder when photos are unavailable. Leave an unconfirmed birthday blank.
+
+The default is a fairy tale in which something impossible grows out of the recipient’s everyday life. Approved photos help the character keep a familiar expression. Review the likeness and painting style in the character study. Then read one illustrated month and decide whether the magic and the character’s response feel right. Approve both before expanding the book. You can also ask for a realistic story.
 
 For a full calendar, each reply carries the project forward. Review the sample page, request a specific revision or approve the direction, then review all twelve months in the assembled digital proof. Print work continues from that proof once the physical specifications are available.
 
